@@ -1,0 +1,1 @@
+[Här är den riktiga wikin för projektet](https://github.com/KevinUd2014/GameProject2016/wiki)
